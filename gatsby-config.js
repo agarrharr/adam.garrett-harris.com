@@ -8,7 +8,8 @@ module.exports = {
     description: `Adam's blog`,
     siteUrl: `http://adam.garrett-harris.com`,
     social: {
-      twitter: `agarrharr`,
+      mastodon: `https://mstdn.social/@agarrharr`,
+      fediverse: `@agarrharr@mstdn.social`,
     },
   },
   plugins: [

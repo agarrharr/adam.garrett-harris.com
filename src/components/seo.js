@@ -20,7 +20,7 @@ const Seo = ({ description = ``, lang = `en`, title, children }) => {
             title
             description
             social {
-              twitter
+              fediverse
             }
           }
         }
@@ -41,8 +41,8 @@ const Seo = ({ description = ``, lang = `en`, title, children }) => {
       <meta property="og:type" content="website" />
       <meta name="twitter:card" content="summary" />
       <meta
-        name="twitter:creator"
-        content={site.siteMetadata?.social?.twitter || ``}
+        name="fediverse:creator"
+        content={site.siteMetadata?.social?.fediverse || ``}
       />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={metaDescription} />

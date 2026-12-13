@@ -19,7 +19,7 @@ const Bio = () => {
             summary
           }
           social {
-            twitter
+            mastodon
           }
         }
       }
@@ -47,9 +47,11 @@ const Bio = () => {
           Written by <strong>{author.name}</strong>
           {author?.summary || null}
           {` `}
-          <a href={`https://twitter.com/${social?.twitter || ``}`}>
-            You should follow him on Twitter
-          </a>
+          {social?.mastodon && (
+            <a href={social.mastodon} rel="me">
+              You can follow him on Mastodon
+            </a>
+          )}
         </p>
       )}
     </div>
