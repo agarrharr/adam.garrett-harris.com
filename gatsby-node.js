@@ -94,7 +94,8 @@ exports.createSchemaCustomization = ({ actions }) => {
     }
 
     type Social {
-      twitter: String
+      mastodon: String
+      fediverse: String
     }
 
     type MarkdownRemark implements Node {
